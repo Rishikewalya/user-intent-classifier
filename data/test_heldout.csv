@@ -1,0 +1,101 @@
+question,label,group,source
+"tl;dr of this lecture",whole_video,h001,heldout
+"What's the gist of this vlog?",whole_video,h001,heldout
+"Walk me through the entire cooking tutorial at a high level",whole_video,h002,heldout
+"What is the overall mood of this concert video?",whole_video,h002,heldout
+"Sum up this security camera recording for the whole night",whole_video,h003,heldout
+"What is this clip of the hiking trip generally about?",whole_video,h003,heldout
+"Main points of the keynote?",whole_video,h004,heldout
+"Briefly describe what this surfing video shows",whole_video,h004,heldout
+"What did the team talk about in this standup, in general?",whole_video,h005,heldout
+"Give me the storyline of this short film",whole_video,h005,heldout
+"Is this video a tutorial, a review, or an advertisement?",whole_video,h006,heldout
+"What is the video's central message?",whole_video,h006,heldout
+"Provide a quick synopsis of the stream",whole_video,h007,heldout
+"Describe the overall setting and activity of this drone footage",whole_video,h007,heldout
+"What genre of video is this?",whole_video,h008,heldout
+"Overview of the interview please",whole_video,h008,heldout
+"What is the speaker trying to convey throughout the talk?",whole_video,h009,heldout
+"Explain what this dashcam recording captures overall",whole_video,h009,heldout
+"How would you describe this video to someone who hasn't watched it?",whole_video,h010,heldout
+"Main subject of this nature footage",whole_video,h010,heldout
+"What's happening in this bodycam video overall?",whole_video,h011,heldout
+"Summarize the lecture's argument",whole_video,h011,heldout
+"Does the speedrun go well overall?",whole_video,h012,heldout
+"What's the whole video about",whole_video,h012,heldout
+"Give a one-paragraph description of this wedding video",whole_video,h013,heldout
+"What does the license plate read?",frame,h014,heldout
+"Which team's logo is on the front of the shirt?",frame,h014,heldout
+"What's written on the menu board?",frame,h015,heldout
+"What shade is the sofa in the living room?",frame,h015,heldout
+"What is the ammo count displayed in the corner?",frame,h016,heldout
+"Whose name is printed on the badge?",frame,h016,heldout
+"What kind of flower is in the vase?",frame,h017,heldout
+"Which website is open in the browser tab?",frame,h017,heldout
+"What does the street sign at the intersection say?",frame,h018,heldout
+"What is the temperature shown on the thermostat?",frame,h018,heldout
+"Which phone is lying on the desk?",frame,h019,heldout
+"What is the person holding in their right hand?",frame,h019,heldout
+"Which hat is the commentator wearing?",frame,h020,heldout
+"What does the slide title say?",frame,h020,heldout
+"What is the timestamp displayed on the camera overlay?",frame,h021,heldout
+"What species is the animal at the edge of the pond?",frame,h021,heldout
+"What does the tattoo on his arm look like?",frame,h022,heldout
+"Which book is on the shelf behind her?",frame,h022,heldout
+"What color is the controller?",frame,h023,heldout
+"What number is on the bus?",frame,h023,heldout
+"What is the caption at the bottom of the screen?",frame,h024,heldout
+"What type of tree is behind the house?",frame,h024,heldout
+"What does the label on the box say?",frame,h025,heldout
+"plate number of the red car",frame,h025,heldout
+"Which shoes is the runner wearing?",frame,h026,heldout
+"when does the goalkeeper make the save",clip,h027,heldout
+"What does the presenter do right before the demo starts?",clip,h027,heldout
+"How many times does the baby laugh?",clip,h028,heldout
+"Find where the cyclist falls",clip,h028,heldout
+"What happens in the last ten seconds?",clip,h029,heldout
+"Which step comes after mixing the batter?",clip,h029,heldout
+"How long does the player stay airborne during the dunk?",clip,h030,heldout
+"When does the elephant start crossing the river?",clip,h030,heldout
+"Show me the part where the fire alarm goes off",clip,h031,heldout
+"What do the speakers discuss from minute 12 to minute 15?",clip,h031,heldout
+"How many goals are scored in the second half?",clip,h032,heldout
+"Who enters the room after the manager leaves?",clip,h032,heldout
+"Moment the boss fight begins",clip,h033,heldout
+"What does she say when she receives the award?",clip,h033,heldout
+"How does the climber reach the summit?",clip,h034,heldout
+"In what order do the performers come on stage?",clip,h034,heldout
+"What happens just before the car crashes?",clip,h035,heldout
+"How many laps does the runner complete?",clip,h035,heldout
+"When does the speaker switch to the Q&A?",clip,h036,heldout
+"Play the section where the bear catches a fish",clip,h036,heldout
+"Which happens first, the toast or the cake cutting?",clip,h037,heldout
+"What does the guard do after hearing the noise?",clip,h037,heldout
+"how many times does he reload during the fight",clip,h038,heldout
+"Describe the action in the first two minutes",clip,h038,heldout
+"Where in the video does the crowd start cheering?",clip,h039,heldout
+"Anything like this in the archive?",multi_video,h040,heldout
+"Do any of the lectures cover transformers?",multi_video,h040,heldout
+"Pull up every clip featuring a penalty kick",multi_video,h041,heldout
+"Which of last week's standups mentioned the outage?",multi_video,h041,heldout
+"Which episodes have a guest from Japan?",multi_video,h042,heldout
+"Rank these three cooking videos by difficulty",multi_video,h042,heldout
+"Is there any footage of a forklift near the loading dock across all cameras?",multi_video,h043,heldout
+"Compare the player's strategy in match 1 versus match 2",multi_video,h043,heldout
+"Find similar scenes to this one in the collection",multi_video,h044,heldout
+"How many of my videos have snow in them?",multi_video,h044,heldout
+"Show all recordings where the CEO speaks",multi_video,h045,heldout
+"Which dashcam videos include a near miss?",multi_video,h045,heldout
+"Between the two interviews, who sounds more confident?",multi_video,h046,heldout
+"Look through the whole library for sunset shots",multi_video,h046,heldout
+"All gameplay sessions where the player loses the boss fight",multi_video,h047,heldout
+"Which tutorials teach how to set up Docker?",multi_video,h047,heldout
+"Match the drone footage that shows the same building",multi_video,h048,heldout
+"Does the topic of climate come up in any of the talks?",multi_video,h048,heldout
+"Differences between the 2022 and 2023 keynotes",multi_video,h049,heldout
+"Which bodycam files show an arrest?",multi_video,h049,heldout
+"Find videos across the dataset that contain a dog catching a frisbee",multi_video,h050,heldout
+"Which of these clips has the longest speech?",multi_video,h050,heldout
+"Give me every instance of someone wearing a helmet in the corpus",multi_video,h051,heldout
+"Cross-reference the two match recordings for the same player's goals",multi_video,h051,heldout
+"videos with whales",multi_video,h052,heldout

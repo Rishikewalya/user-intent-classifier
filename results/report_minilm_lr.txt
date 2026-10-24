@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+ whole_video       0.92      0.96      0.94        25
+       frame       0.88      0.88      0.88        25
+        clip       0.85      0.88      0.86        25
+ multi_video       0.91      0.84      0.88        25
+
+    accuracy                           0.89       100
+   macro avg       0.89      0.89      0.89       100
+weighted avg       0.89      0.89      0.89       100

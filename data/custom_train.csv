@@ -1,0 +1,177 @@
+question,label,group,source
+Summarize this podcast episode,whole_video,c001,custom
+What is this podcast mainly about?,whole_video,c001,custom
+Give me the key takeaways from the whole episode,whole_video,c001,custom
+"Overall, what topics does the host cover?",whole_video,c001,custom
+Give me a summary of the whole match,whole_video,c002,custom
+How did the game go overall?,whole_video,c002,custom
+Recap the entire game for me,whole_video,c002,custom
+What was the overall story of this match?,whole_video,c002,custom
+Summarize the full gameplay session,whole_video,c003,custom
+What happens overall in this playthrough?,whole_video,c003,custom
+Describe the whole stream in a few sentences,whole_video,c003,custom
+What is this gameplay video about?,whole_video,c003,custom
+What is this wildlife documentary about?,whole_video,c004,custom
+Give me an overview of the whole documentary,whole_video,c004,custom
+What is the main theme of this nature film?,whole_video,c004,custom
+Summarize the documentary from start to finish,whole_video,c004,custom
+Summarize this meeting,whole_video,c005,custom
+What were the main decisions made in the meeting?,whole_video,c005,custom
+Give me notes for the full meeting recording,whole_video,c005,custom
+What was this meeting about overall?,whole_video,c005,custom
+What is the person doing overall in this first-person video?,whole_video,c006,custom
+Describe the whole activity in this egocentric recording,whole_video,c006,custom
+What is the general task being carried out in this video?,whole_video,c006,custom
+Give me a high-level description of this footage,whole_video,c006,custom
+What does the sign in the background say?,frame,c007,custom
+Read the text on the banner,frame,c007,custom
+What is written on the whiteboard?,frame,c007,custom
+What words appear on the signboard behind the speaker?,frame,c007,custom
+What color is the jacket the man is wearing?,frame,c008,custom
+What is the woman wearing?,frame,c008,custom
+Which color is the car parked on the left?,frame,c008,custom
+What colour is the goalkeeper's jersey?,frame,c008,custom
+What is the score shown on the scoreboard?,frame,c009,custom
+What does the scoreboard display?,frame,c009,custom
+What number is on the player's jersey?,frame,c009,custom
+What is the jersey number of the striker?,frame,c009,custom
+What brand is the laptop on the desk?,frame,c010,custom
+Which logo is on the screen?,frame,c010,custom
+What is the brand of the bottle?,frame,c010,custom
+What product is shown on the table?,frame,c010,custom
+How much health does the player have on the HUD?,frame,c011,custom
+What weapon is equipped on screen?,frame,c011,custom
+What level is displayed on the screen?,frame,c011,custom
+What is shown on the minimap?,frame,c011,custom
+What animal is standing near the water?,frame,c012,custom
+What object is on the kitchen counter?,frame,c012,custom
+What is in the person's left hand?,frame,c012,custom
+What kind of bird is on the branch?,frame,c012,custom
+When does the dog jump over the fence?,clip,c013,custom
+At what point does the dog clear the fence?,clip,c013,custom
+Find the moment the dog jumps the fence,clip,c013,custom
+Show me the part where the dog jumps over the fence,clip,c013,custom
+What happens after the goal is scored?,clip,c014,custom
+What does the team do right after scoring?,clip,c014,custom
+Show me the celebration following the goal,clip,c014,custom
+What follows the goal in the match?,clip,c014,custom
+How many times does the speaker mention the budget?,clip,c015,custom
+How many times does the player die in the first level?,clip,c015,custom
+How many passes are made before the shot?,clip,c015,custom
+Count how many times the lion roars,clip,c015,custom
+What happens between the first and second question in the interview?,clip,c016,custom
+Describe what happens between minute 3 and minute 5,clip,c016,custom
+What occurs between the opening and the final scene?,clip,c016,custom
+Show the segment between the two goals,clip,c016,custom
+In what order are the dishes cooked?,clip,c017,custom
+In what sequence does the speaker present the slides?,clip,c017,custom
+"What does the person do first, and then next?",clip,c017,custom
+What is the order of events in the heist scene?,clip,c017,custom
+How does the chef flip the pancake?,clip,c018,custom
+What does the person do after entering the room?,clip,c018,custom
+Find the part where someone opens the door,clip,c018,custom
+When does the customer walk to the counter?,clip,c018,custom
+Which videos show a goal in the last minute?,multi_video,c019,custom
+Find all matches where a goal is scored late,multi_video,c019,custom
+Search my recordings for last-minute goals,multi_video,c019,custom
+In which games did a team score in stoppage time?,multi_video,c019,custom
+Compare the two podcast episodes on the same topic,multi_video,c020,custom
+How do these two interviews differ?,multi_video,c020,custom
+Contrast the speaker's points across these episodes,multi_video,c020,custom
+What is different between episode 3 and episode 4?,multi_video,c020,custom
+Which meeting recordings mention the product launch?,multi_video,c021,custom
+Find every meeting where the launch date was discussed,multi_video,c021,custom
+Search all meetings for the product launch,multi_video,c021,custom
+List the recordings in which we talk about the launch,multi_video,c021,custom
+Find all videos with a red car,multi_video,c022,custom
+Which clips in my library contain a red car?,multi_video,c022,custom
+Search the whole collection for red cars,multi_video,c022,custom
+Show every video in which a red car appears,multi_video,c022,custom
+"Across all surveillance footage, who enters the lobby after midnight?",multi_video,c023,custom
+Which cameras recorded someone entering after midnight?,multi_video,c023,custom
+Search all camera feeds for people entering at night,multi_video,c023,custom
+Find every feed where a person enters the building late,multi_video,c023,custom
+Which wildlife videos feature lions hunting?,multi_video,c024,custom
+Find all documentaries showing predators hunting,multi_video,c024,custom
+Search my nature videos for hunting scenes,multi_video,c024,custom
+In which of my videos do animals hunt?,multi_video,c024,custom
+Walk me through the main points of the entire lecture,whole_video,c025,custom_added
+Give me the big-picture recap of this cooking tutorial,whole_video,c025,custom_added
+What are the main themes across this travel vlog?,whole_video,c025,custom_added
+Explain the full presentation from beginning to end,whole_video,c025,custom_added
+"Summarize the entire news report, not just one moment",whole_video,c026,custom_added
+What is covered throughout this science explainer?,whole_video,c026,custom_added
+Give an overview of the full interview recording,whole_video,c026,custom_added
+Tell me the overall narrative of this short film,whole_video,c026,custom_added
+What happens across the complete repair demonstration?,whole_video,c027,custom_added
+Recap the full classroom lesson,whole_video,c027,custom_added
+Describe the overall flow of the workout video,whole_video,c027,custom_added
+What are the key ideas in this full conference talk,whole_video,c027,custom_added
+Give me a start-to-finish recap of the rescue documentary,whole_video,c028,custom_added
+What is the complete episode about?,whole_video,c028,custom_added
+Outline the whole renovation video,whole_video,c028,custom_added
+Summarize the full concert recording,whole_video,c028,custom_added
+Identify the symbol printed on the mug,frame,c030,custom_added
+Is the person holding a phone or a remote in this image?,frame,c030,custom_added
+Read the small label on the medicine box,frame,c030,custom_added
+What shape is the road sign?,frame,c030,custom_added
+Which side of the table is the blue folder on?,frame,c031,custom_added
+What text is visible on the computer window?,frame,c031,custom_added
+Describe the hat visible in this shot,frame,c031,custom_added
+How many cups are on the shelf in this frame?,frame,c031,custom_added
+What is the name on the name tag?,frame,c032,custom_added
+Which animal appears in the upper-right corner?,frame,c032,custom_added
+What icon is visible beside the battery indicator?,frame,c032,custom_added
+What material does the countertop appear to be?,frame,c032,custom_added
+"Is the traffic light red, amber, or green in this shot?",frame,c033,custom_added
+What number is printed on the package?,frame,c033,custom_added
+What is displayed on the monitor at this instant?,frame,c033,custom_added
+Which hand is holding the spoon in this frame?,frame,c033,custom_added
+Locate the instant the cyclist brakes near the crossing,clip,c035,custom_added
+Track what the presenter does immediately after the chart appears,clip,c035,custom_added
+At what timestamp does the train pass the platform sign?,clip,c035,custom_added
+Describe the exchange just before the referee blows the whistle,clip,c035,custom_added
+Count the times the doorbell rings during this segment,clip,c036,custom_added
+Show the sequence where the box is opened and its contents removed,clip,c036,custom_added
+What changes from the start of this scene to its end?,clip,c036,custom_added
+Find the moment the singer switches to a higher note,clip,c036,custom_added
+When does the child put the toy back on the shelf?,clip,c037,custom_added
+How many times does the camera cut during the announcement?,clip,c037,custom_added
+What does the mechanic do after tightening the bolt?,clip,c037,custom_added
+Show the brief scene in which the lights go out,clip,c037,custom_added
+Describe the actions leading up to the first serve,clip,c038,custom_added
+When does the presenter return to the previous slide?,clip,c038,custom_added
+Count how often the alarm sounds in this recording,clip,c038,custom_added
+What occurs just after the bus pulls away?,clip,c038,custom_added
+Have we recorded anything resembling this science demonstration elsewhere?,multi_video,c040,custom_added
+Which archived lectures discuss neural networks?,multi_video,c040,custom_added
+Compare the opening remarks in our three town-hall recordings,multi_video,c040,custom_added
+Find other clips featuring a cyclist wearing a yellow helmet,multi_video,c040,custom_added
+"Across the archive, where does the same song play?",multi_video,c041,custom_added
+Do any of my saved tutorials show this exact repair step?,multi_video,c041,custom_added
+Compare the conclusions from the quarterly review meetings,multi_video,c041,custom_added
+Look through the library for clips of whales breaching,multi_video,c041,custom_added
+Which recordings include the phrase about delivery delays?,multi_video,c042,custom_added
+Find other match footage with a penalty shootout,multi_video,c042,custom_added
+How do the product demos from spring and autumn differ?,multi_video,c042,custom_added
+Is this person visible in any of the other event videos?,multi_video,c042,custom_added
+Search the collection for cooking scenes involving a wok,multi_video,c043,custom_added
+Which archived talks cover renewable energy storage?,multi_video,c043,custom_added
+Compare the weather reports recorded on different days,multi_video,c043,custom_added
+Where else does a blue delivery van appear in the footage?,multi_video,c043,custom_added
+Recap the full astronomy club presentation.,whole_video,c029,custom_added
+What does the entire recorded art class focus on?,whole_video,c029,custom_added
+Summarize the complete hiking trip video.,whole_video,c029,custom_added
+Give me the overall story of the recorded science fair.,whole_video,c029,custom_added
+What is the time shown on the wall clock?,frame,c034,custom_added
+Which button is highlighted on the control panel?,frame,c034,custom_added
+Read the price tag attached to the coat.,frame,c034,custom_added
+What color is the suitcase beside the bench?,frame,c034,custom_added
+Find the instant the goalkeeper catches the ball.,clip,c039,custom_added
+What does the presenter do right after the demonstration fails?,clip,c039,custom_added
+Count how often the bell rings before the scene ends.,clip,c039,custom_added
+Show the section when the cyclist dismounts.,clip,c039,custom_added
+Which saved recordings show a ferry arriving at a dock?,multi_video,c044,custom_added
+Compare the recipes demonstrated in these cooking lessons.,multi_video,c044,custom_added
+Where else in the archive is a wind turbine shown?,multi_video,c044,custom_added
+Which recorded talks mention battery recycling?,multi_video,c044,custom_added

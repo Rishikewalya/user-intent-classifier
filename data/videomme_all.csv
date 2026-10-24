@@ -1,0 +1,293 @@
+group,question,task_type,label,ambiguous
+YPaLGP_xr-w,"Based on the video, which of the following statements provides the most accurate explanation for why the Statue of Liberty is green in color?",Object Reasoning,,True
+YPaLGP_xr-w,How did the photographer who took pictures of the three tourists in the video take the photo?,Action Reasoning,clip,False
+YPaLGP_xr-w,"Based on the information provided by the video, where is the best spot for tourists to take aerial photos of the sculpture mentioned in the video?",Spatial Perception,frame,False
+jkNxmTrrZSk,What does the video depict?,Information Synopsis,whole_video,False
+jkNxmTrrZSk,Which object is depicted as a small flying black dot at the start of the video?,Temporal Perception,clip,False
+jkNxmTrrZSk,What might be the primary focus of the video?,Information Synopsis,whole_video,False
+Qyg_91gNHCc,How many bridges can be spotted in the video?,Counting Problem,clip,False
+Qyg_91gNHCc,What do the scenes shot on Indus River and Yangze River have in common?,Object Recognition,frame,False
+Qyg_91gNHCc,In which river's bank is it possible to see snow?,Object Recognition,frame,False
+DF_J3vCcbBA,How does the color of lava change when exposed to the air for a short while?,Attribute Perception,frame,False
+DF_J3vCcbBA,"According to the video, how do the geologists collect lava safely?",Action Recognition,clip,False
+DF_J3vCcbBA,How do the geologists cool the lava down?,Action Reasoning,clip,False
+K0mjUgHKfJo,How many circles can be observed in the first few seconds of the video?,Counting Problem,clip,False
+K0mjUgHKfJo,"Based on the information provided by the video, what is the reason for the phenomenon that the atmospheric temperature in some places is lower than the sea water temperature?",Spatial Reasoning,,True
+K0mjUgHKfJo,What is the red color in the circle most likely to represent?,Object Reasoning,,True
+NEFG7YcIDcI,Which ocean do the thunderstorms in the video need to cross before they reach America?,Object Recognition,frame,False
+NEFG7YcIDcI,What does the speaker in the video dress like?,Attribute Perception,frame,False
+NEFG7YcIDcI,Which of the following statement is true according to the video?,Object Reasoning,,True
+8TNPeimqOO0,Which element doesn't show up in the video?,Object Recognition,frame,False
+8TNPeimqOO0,"According to the video, which of the following statements is not correct?",Attribute Perception,frame,False
+8TNPeimqOO0,Which of the following facts is not caused by the iceberg mentioned in the video?,Spatial Reasoning,,True
+7iXM5aq53Ts,"As depicted in the video, which smart phone is advertised on the screen of the laptop?",OCR Problems,frame,False
+7iXM5aq53Ts,What is the icon of Keyborad Cleaner app shown in the video?,Object Recognition,frame,False
+7iXM5aq53Ts,What does the man use to clean the keyboard in this video?,Object Recognition,frame,False
+M69Sn3OERZo,What color is the monkey depicted in the video?,Attribute Perception,frame,False
+M69Sn3OERZo,What animal saves the monkey in the video?,Object Recognition,frame,False
+M69Sn3OERZo,What action does the monkey do after being rescued?,Action Recognition,clip,False
+G267g0DpCVg,Which item  does the man throw into the trash at the beginning of the video?,Object Recognition,frame,False
+G267g0DpCVg,What is the man in the video eating?,Object Recognition,frame,False
+G267g0DpCVg,Why did the man in the video laugh at the end?,Action Reasoning,clip,False
+MPfuSfiZ96A,How many birds can be observed perched on the street lamp in the first half of the video?,Counting Problem,clip,False
+MPfuSfiZ96A,What do the people in the village show in the video used to illuminate the night?,Information Synopsis,whole_video,False
+MPfuSfiZ96A,What is the purpose of collecting sap from a rubber tree in the video?,Action Reasoning,clip,False
+c0siCya457M,"According to the video, which of the following events occurred in India?",Information Synopsis,whole_video,False
+c0siCya457M,"According to the video, what is the primary demand of farmers?",Information Synopsis,whole_video,False
+c0siCya457M,What colour is the news presenter's coat?,Attribute Perception,frame,False
+YlAefotZNAc,What clothes were the boys being interviewed wearing?,Attribute Perception,frame,False
+YlAefotZNAc,What is the mood of the people interviewed in the video who experienced the blizzard?,Attribute Perception,frame,False
+YlAefotZNAc,"According to the video, what is the reason why the interviewed man frequently observes snow?",Object Reasoning,,True
+LlajSKnbcGk,"According to the video, how many persons are shot to death by the player before he is dead?",Counting Problem,clip,False
+LlajSKnbcGk,What color are his gloves in the video?,Attribute Perception,frame,False
+LlajSKnbcGk,Where is the player finally dead?,Spatial Perception,frame,False
+913JhnW28U4,From which country does the first-place athlete in the video originate?,Attribute Perception,frame,False
+913JhnW28U4,What swimming stroke does the athlete in the video use?,Action Recognition,clip,False
+913JhnW28U4,What is the time difference in seconds between the second and third place in the competition results shown at the end of the video?,Counting Problem,clip,False
+wGfRSojH0PE,What is the score after this game?,OCR Problems,frame,False
+wGfRSojH0PE,What is the man in black doing while standing beside the field and in front of the Dove board?,Object Recognition,frame,False
+wGfRSojH0PE,How did the white team win this game?,Action Recognition,clip,False
+2QTiAmvygC4,Which color of pants is the person wearing while playing the piano in the video?,Attribute Perception,frame,False
+2QTiAmvygC4,What is the exact number of performers in the video?,Counting Problem,clip,False
+2QTiAmvygC4,What is happening in the video?,Information Synopsis,whole_video,False
+pcm_E7UoKLo,"According to the video, what country does the shortest woman in the world come from?",Attribute Perception,frame,False
+pcm_E7UoKLo,"According to the opening scene of the video, what color tie is the man wearing with his suit?",Attribute Perception,frame,False
+pcm_E7UoKLo,"Based on the video, which statement is true regarding the height comparison of the world's shortest man and shortest woman?",Attribute Perception,frame,False
+026dzf-vc5g,Which skill is not included in the little girl's performance?,Action Recognition,clip,False
+026dzf-vc5g,"According to the little girl's expression, how does she feel after finishing her performance?",Object Reasoning,,True
+026dzf-vc5g,What is the color of the little girl wearing shorts?,Attribute Perception,frame,False
+FlcVBKTSjRs,How many spoons are used to make the holder in the video?,Counting Problem,clip,False
+FlcVBKTSjRs,Which object does the holder made in this video visually resemble?,Object Recognition,frame,False
+FlcVBKTSjRs,What is the primary focus or main topic of this video?,Information Synopsis,whole_video,False
+9v9NHoTXc-Q,What color are the shoes worn by the boy with the white hat?,Attribute Perception,frame,False
+9v9NHoTXc-Q,Which of the following objects is the pink satin high-heeled shoe placed on in the video?,Spatial Perception,frame,False
+9v9NHoTXc-Q,What is this video about?,Information Synopsis,whole_video,False
+frX8GujpmkI,What is the emotion of the video?,Spatial Reasoning,,True
+frX8GujpmkI,What is the woman wearing with a light green striped handbag in the video?,Object Recognition,frame,False
+frX8GujpmkI,"At the end of the video, how many people are there on the staircase along a coastal hillside?",Counting Problem,clip,False
+uVR-DZQuRbM,What is the role of the man speaking in the video?,Object Reasoning,,True
+uVR-DZQuRbM,What are the characteristics of the makeup in the video?,Object Recognition,frame,False
+uVR-DZQuRbM,What is the color of the sponge ball used for applying foundation in the video?,Attribute Perception,frame,False
+OGQ7KwUXuBk,What is the pregnant woman wearing in the video?,Object Recognition,frame,False
+OGQ7KwUXuBk,Where did the video take place?,Spatial Reasoning,,True
+OGQ7KwUXuBk,"What is the total number of nominations received by the movie ""Oppenheimer""?",OCR Problems,frame,False
+2iHmlBmLKUE,Which topic does the video cover?,Information Synopsis,whole_video,False
+2iHmlBmLKUE,What is the capacity of the refill if the capacity of a bottle of perfume is 50mL?,Object Reasoning,,True
+2iHmlBmLKUE,Which of the following best describes the shape of the perfume bottle?,Attribute Perception,frame,False
+RU8IfXp7LbE,What time does the man in the video get up?,OCR Problems,frame,False
+RU8IfXp7LbE,Which activity is not shown in the video?,Action Recognition,clip,False
+RU8IfXp7LbE,What does the man shown in the video do after swimming?,Action Recognition,clip,False
+2gFxZmb0dMo,"What is the most likely role of the blonde woman in the video, clad in a blue T-shirt and black shorts?",Object Reasoning,,True
+2gFxZmb0dMo,What are the people in the video doing in the lake?,Action Recognition,clip,False
+2gFxZmb0dMo,Which hair color does the little boy have while playing the guitar in the video?,Attribute Perception,frame,False
+27YZLpw0M98,What camera does the protagonist in the video use to shoot?,OCR Problems,frame,False
+27YZLpw0M98,What color clothing is the protagonist wearing while carrying a tripod over his shoulder?,Attribute Perception,frame,False
+27YZLpw0M98,Which of the following topics is the most likely focus of this video?,Information Synopsis,whole_video,False
+Lv7cYKTYE2g,What color is Ms. Milani's boss' clothing in the video?,Attribute Perception,frame,False
+Lv7cYKTYE2g,"What is the primary difference between Arbeitslosengeld and Bürgergeld, as depicted in the video?",Object Reasoning,,True
+Lv7cYKTYE2g,What is the overall message of the video?,Information Synopsis,whole_video,False
+g7PjwIzqyCQ,What is the primary focus of the video?,Information Synopsis,whole_video,False
+g7PjwIzqyCQ,Where were the video clips of the mountain tour taken from among the following options?,Spatial Reasoning,,True
+g7PjwIzqyCQ,What color of pants is the female commentator wearing in the video?,Attribute Perception,frame,False
+IaTaaNinolU,Which of the following features can describe Hamlet in the video?,Attribute Perception,frame,False
+IaTaaNinolU,Which of the following events happened after Polonius's death?,Temporal Reasoning,clip,False
+IaTaaNinolU,Why didn't the English king kill Hamlet?,Action Reasoning,clip,False
+URUJD5NEXC8,Which cellular structure is responsible for receiving proteins according to the video?,Object Recognition,frame,False
+URUJD5NEXC8,Which components are part of the object described in the video?,Attribute Perception,frame,False
+URUJD5NEXC8,"What is the correct chronological order in which the following parts of the video appear?
+(a) Human lungs.
+(b) Protein folding distortion.
+(c) Mice, plants and cells.",Temporal Reasoning,clip,False
+zIbNJCSCEjk,What event wasn't mentioned within the video?,Object Recognition,frame,False
+zIbNJCSCEjk,"According to the video, how much did the central bank drop interest rates during the epidemic?",OCR Problems,frame,False
+zIbNJCSCEjk,Why does the price of apples go up in the video?,Object Reasoning,,True
+MaAv2IVzqhM,What is the main theme of the video?,Information Synopsis,whole_video,False
+MaAv2IVzqhM,What can be inferred about the location of LIGO Hanford in the video?,Spatial Reasoning,,True
+MaAv2IVzqhM,Which of the following gravitational wave detectors was featured in the video?,Object Reasoning,,True
+_qepWb_NVj4,How many different points of views about the amount of continents are mentioned in the video?,Counting Problem,clip,False
+_qepWb_NVj4,Which of the following statements about the Eight-Continents theory is true according to the video?,Object Reasoning,,True
+_qepWb_NVj4,What's the third criteria promoted by Nick Mortimer that a continent must meet?,OCR Problems,frame,False
+7fnVcXfPe5c,"Which option correctly indicates the location of the ""psychological tip"" written in white on the board when illustrating the third suggestion in the video?",Spatial Perception,frame,False
+7fnVcXfPe5c,What does the visualization in the video most closely resemble?,Object Recognition,frame,False
+7fnVcXfPe5c,What is the purpose of drawing a bifurcated tree when introducing the threading?,Action Reasoning,clip,False
+bepwr1-CNRU,Which of the following is correct for ranking Tesla models from shortest to longest 0-60 mph acceleration time based on the video?,Temporal Reasoning,clip,False
+bepwr1-CNRU,What is this video about?,Information Synopsis,whole_video,False
+bepwr1-CNRU,What is the driving range of Tesla Model X Long Range version on a single charge?,OCR Problems,frame,False
+QxYHkKLaFmY,What is covered on the ground of the castle?,Object Recognition,frame,False
+QxYHkKLaFmY,What color is the dragon?,Object Recognition,frame,False
+QxYHkKLaFmY,What is the creature do at last?,Object Recognition,frame,False
+QrmxMNBhH2Q,What does this video end with?,Information Synopsis,whole_video,False
+QrmxMNBhH2Q,"In the live show featured in the first half of this video, what hairstyle does the second member who starts to sing have?",Attribute Perception,frame,False
+QrmxMNBhH2Q,Which of the following sections is not included in the video?,Object Reasoning,,True
+3EQLFHRHpag,The problems people encounter in the video are caused by what?,Information Synopsis,whole_video,False
+3EQLFHRHpag,In which part of the video is a man wearing a red jersey interviewed?,Temporal Perception,clip,False
+3EQLFHRHpag,What emotion is the song sung by the woman at the end of the video expressing?,Attribute Perception,frame,False
+HK13nVxBYxI,How many people were interviewed in the video?,Counting Problem,clip,False
+HK13nVxBYxI,What is the interviewed man's opinion on cryptocurrencies in the video?,Information Synopsis,whole_video,False
+HK13nVxBYxI,"According to the video, what has the price of Bitcoin reached in dollars?",OCR Problems,frame,False
+ACvLYz9nHvg,How many consecutive hits did player #39 in the video have in his first start?,Counting Problem,clip,False
+ACvLYz9nHvg,What country's practice game is this?,Object Recognition,frame,False
+ACvLYz9nHvg,What are most of the technical moves completed by the players in the video?,Action Recognition,clip,False
+KlbDo9o5SC8,"What are the players doing before the match formally begins, according to the video?",Action Recognition,clip,False
+KlbDo9o5SC8,"In the match, which player commits the first foul?",Action Recognition,clip,False
+KlbDo9o5SC8,What do the match statistics in the bottom left corner of the video indicate at the match time 89:17?,Object Reasoning,,True
+SBssmtYTJpM,What is the first diving event shown in the video?,Action Recognition,clip,False
+SBssmtYTJpM,Where and when was the diving scene in the video taken?,OCR Problems,frame,False
+SBssmtYTJpM,What is the last set of diving moves shown by the two female athletes in the video?,Action Recognition,clip,False
+ZQIZx5Oqw88,"In the introductions of the athletes at the beginning of the video, what is the sequence of the French athlete, the American athlete, and the South African athlete?",Temporal Reasoning,clip,False
+ZQIZx5Oqw88,Which team in the video reached the finish line first?,Object Recognition,frame,False
+ZQIZx5Oqw88,In which baton handover process in the video did a player fall?,Temporal Perception,clip,False
+UIX6f0xMQ2U,How many times does the video show a long jump with a distance of 8 metres 53?,Counting Problem,clip,False
+UIX6f0xMQ2U,"What is the order in which the following long jump processes appear in the video?
+① 8.53m Rome 2018
+② 8.53m London 2018
+③ 8.56m Shanghai 2018
+④ 8.53m Birmingham 2018",Temporal Reasoning,clip,False
+UIX6f0xMQ2U,Where and when was the longest jump in the video set?,OCR Problems,frame,False
+vf3sPa2W0sA,What are the medals won by the athletes recorded in the video?,Object Recognition,frame,False
+vf3sPa2W0sA,Which of the following times and places does not appear in the video?,OCR Problems,frame,False
+vf3sPa2W0sA,What was the score of the silver medalist in the last match shown in the video?,OCR Problems,frame,False
+DfZIv2FKWj4,What is the score at the half time?,OCR Problems,frame,False
+DfZIv2FKWj4,Which team gets more scores at the second half time?,Object Reasoning,,True
+DfZIv2FKWj4,What sport are the two teams of athletes playing?,Object Recognition,frame,False
+awHc8IySU-I,"Among the games, which winner has the quickest finishing time?",Object Reasoning,,True
+awHc8IySU-I,How many athletes successfully finished the game in 2010?,Counting Problem,clip,False
+awHc8IySU-I,How are the five moments of champion organized in this video?,Temporal Perception,clip,False
+_w4XRiUVfY4,How many people appear in the video?,Counting Problem,clip,False
+_w4XRiUVfY4,Which institution is associated with Pitch Slapped in the video?,OCR Problems,frame,False
+_w4XRiUVfY4,"Based on the video, how is the group dressed for their performance?",Attribute Perception,frame,False
+a8IGDMrohnY,What does the little magician wear?,Object Recognition,frame,False
+a8IGDMrohnY,What card does the male judge pick?,Object Recognition,frame,False
+a8IGDMrohnY,What is the magic the magician playing?,Action Recognition,clip,False
+a7jZszvFpTY,"According to this video, in which order do the following events happened?
+(a) Forming a human pole.
+(b) Jumping through white hoops.
+(c) Forming a human cross.",Temporal Reasoning,clip,False
+a7jZszvFpTY,How do the performers end their performance?,Action Recognition,clip,False
+a7jZszvFpTY,What do the performers wear?,Object Recognition,frame,False
+3EQzRz-V7uE,"At the beginning of this video, how many rounds of yellow thread are wrapped around the fingers?",Counting Problem,clip,False
+3EQzRz-V7uE,Which of the following options is NOT one of the purposes of red threads?,Object Reasoning,,True
+3EQzRz-V7uE,What is this video mainly about?,Information Synopsis,whole_video,False
+biiLScgI3u4,Which of the following ingredients is not used in the video?,Object Recognition,frame,False
+biiLScgI3u4,How does the person weave the same colored thread?,Action Recognition,clip,False
+biiLScgI3u4,What kind of handicraft is made in this video?,Attribute Perception,frame,False
+ooqdg9Wr-mo,What food in the video is worth $750?,OCR Problems,frame,False
+ooqdg9Wr-mo,Which of the following food in the video is cheapest?,Object Reasoning,,True
+ooqdg9Wr-mo,"Inferring from the video, why does the man in the video choose the latter between caviar and roasted butter beans?",Action Reasoning,clip,False
+6DbsOZU8mBM,"Extrapolating from the video, what does the brand OSMO in the video sell?",Object Reasoning,,True
+6DbsOZU8mBM,What is the third baked food in the video?,Temporal Perception,clip,False
+6DbsOZU8mBM,What treat did the little hamster savor at the end of the video?,Object Recognition,frame,False
+x-ccfWcbht4,In which year did the main character in the video win his second Emmy?,Object Reasoning,,True
+x-ccfWcbht4,How old is the woman in the video in 2019?,Object Reasoning,,True
+x-ccfWcbht4,What is the correct chronological order in which the following looks appeared?,Temporal Reasoning,clip,False
+NeLj-gLWgug,Which of the following options correctly sorts the sequence of events in the video?,Temporal Reasoning,clip,False
+NeLj-gLWgug,What time does the male protagonist in the video go out to relax?,OCR Problems,frame,False
+NeLj-gLWgug,Which food was absent from the hero's last meal in the video?,Object Recognition,frame,False
+A30IuIjQYYg,Which country is recorded by the video?,Spatial Reasoning,,True
+A30IuIjQYYg,What is the correct order in which the activities appear in the video?,Temporal Reasoning,clip,False
+A30IuIjQYYg,How many times does underwater photography appear in the video?,Counting Problem,clip,False
+lNvBXLbInXE,What is the second yoga pranayama method demonstrated by the man in the video?,OCR Problems,frame,False
+lNvBXLbInXE,Which exercise did the man in the video do that required him to block his nose?,Action Recognition,clip,False
+lNvBXLbInXE,What is the last move the man makes in the video?,OCR Problems,frame,False
+xKiRmesHWIA,What's the main idea of the video?,Information Synopsis,whole_video,False
+xKiRmesHWIA,Which of the following things mentioned in the video was not the cause of the split of the country?,Object Recognition,frame,False
+xKiRmesHWIA,"In the middle of the video a shield appears on a mountain in Central Europe, what does this stand for?",Object Reasoning,,True
+O7zcPvQDIMU,What is the best title for this video?,Information Synopsis,whole_video,False
+O7zcPvQDIMU,"In accordance with the video footage, which of the following events happened after the battle at Standford Bridge?",Temporal Reasoning,clip,False
+O7zcPvQDIMU,Which of the following statements about William the Conquer is true based on the video?,Object Reasoning,,True
+ElWG0_kjy_Y,What is the main idea of the video?,Information Synopsis,whole_video,False
+ElWG0_kjy_Y,What is not true about the painting based on the video?,Object Reasoning,,True
+ElWG0_kjy_Y,"As depicted in the video, which of the following knowledge and techniques doesn't contribute to Mona Lisa's mysterious smile?",Object Reasoning,,True
+LCfBYE97rFk,What does Paula Scher often do when she sits down at her desk as depicted in the video?,Temporal Reasoning,clip,False
+LCfBYE97rFk,"According to what is shown in the video, what is not true about the design for local people after the disaster?",Attribute Perception,frame,False
+LCfBYE97rFk,"In line with the video evidence, which of the following features can not describe Paula Scher?",Object Reasoning,,True
+mOiEOs3ZlT8,What is the video mainly about?,Information Synopsis,whole_video,False
+mOiEOs3ZlT8,"In accordance with the video footage, what is not true about the portraits?",Object Reasoning,,True
+mOiEOs3ZlT8,"As depicted in the video, what does the cocked elbow in Copley's work reveal?",Action Reasoning,clip,False
+5LU_XY0z2ZY,What is the theme of the video?,Information Synopsis,whole_video,False
+5LU_XY0z2ZY,What could be the key to truly combating and even preventing the disease that the video mainly talks about?,Object Reasoning,,True
+5LU_XY0z2ZY,What could we do in our daily life to help prevent the disease that the video mainly talks about?,Object Reasoning,,True
+J5Npf2xJpag,"According to the given video, what is the main focus of it?",Information Synopsis,whole_video,False
+J5Npf2xJpag,Why do the companies featured in the video face challenges when entering the IPO underwriting business?,Information Synopsis,whole_video,False
+J5Npf2xJpag,How did the collapse of Long Term Capital Management (LTCM) affect Goldman Sachs in the video?,Object Reasoning,,True
+YtAL8y2lACs,How many people does the Ross Ice Shelf team consist of?,Counting Problem,clip,False
+YtAL8y2lACs,Why was the team so cautious upon the helicopter's landing?,Action Reasoning,clip,False
+YtAL8y2lACs,"In line with the video evidence, how do the fractures form?",Object Reasoning,,True
+1NYQf_OXDqI,"Based on the video, what is the relationship of Tom and Jerry when they meet the witch?",Action Reasoning,clip,False
+1NYQf_OXDqI,How do Tom and Jerry share a similarity as depicted in the video?,Action Reasoning,clip,False
+1NYQf_OXDqI,"In line with the video evidence, what is the weakness of the villain?",Action Reasoning,clip,False
+qd2ivr-5oEM,Which of the following contents was NOT mentioned in the video?,Information Synopsis,whole_video,False
+qd2ivr-5oEM,"According to the content of the video, what position does Marineland's statement aim to express?",Action Reasoning,clip,False
+qd2ivr-5oEM,"In the middle section of the video, regarding the news about a ship colliding with a bridge, how do the news anchor and the guest judge when the first power outage occurred on the ship in the video?",Action Reasoning,clip,False
+xvQOEdwAgj0,Which is the position that is banned mostly from the game?,Action Recognition,clip,False
+xvQOEdwAgj0,"As depicted in the video, how do the jungles of two teams start?",Action Recognition,clip,False
+xvQOEdwAgj0,How did the final battle unfold?,Action Recognition,clip,False
+S8w44Tl5atk,Why does the player take the five cards at the beginning of this video?,Action Reasoning,clip,False
+S8w44Tl5atk,What type of cards does the play require at the start of the game?,Object Recognition,frame,False
+S8w44Tl5atk,What is the occupation of the character that the player uses?,Object Recognition,frame,False
+4qYqPmIO0v0,What happened to the team on the counterattack after Sabonis' first steal?,Action Recognition,clip,False
+4qYqPmIO0v0,How many athletic goals did LIT score from the last technical statistic on shooting percentage before halftime to the end of the half?,Counting Problem,clip,False
+4qYqPmIO0v0,How many timeouts does the HUN actively consume throughout the game?,Counting Problem,clip,False
+RwdvZLz-aSk,What is this video mainly about?,Information Synopsis,whole_video,False
+RwdvZLz-aSk,What is the video's evaluation of the main character's performance as a football coach?,Object Reasoning,,True
+RwdvZLz-aSk,What is the video's assessment of the main character based on the details provided in the video?,Object Reasoning,,True
+md6mZDhuR9s,What is the central theme of the video?,Information Synopsis,whole_video,False
+md6mZDhuR9s,The video mentions the goal-scoring contributions of which players?,Object Recognition,frame,False
+md6mZDhuR9s,How would you assess the passing skills as suggested in the video?,Action Reasoning,clip,False
+gTPHH880Cyc,"At the start of the race, why do the athletes line up as depicted in the video?",Spatial Reasoning,,True
+gTPHH880Cyc,"In the video, why does a person suddenly appear in front of the leading team of runners when it is already 7,600 meters?",Object Reasoning,,True
+gTPHH880Cyc,What happened to the championship-winning athlete in the video during the last 400 meters of the race?,Action Reasoning,clip,False
+SB4NLADmT_k,Which player is lying on the ground receiving treatment in the first half of the video?,Object Recognition,frame,False
+SB4NLADmT_k,What is the problem with Tosin OKE's presence in the game in the video?,Action Reasoning,clip,False
+SB4NLADmT_k,Which player in the video is always in the lead?,Object Reasoning,,True
+g8UiXbc19og,Which of the following options correctly sequences the order in which the competition items appear in the video?,Temporal Reasoning,clip,False
+g8UiXbc19og,Why did the Canadian athlete suddenly collapse during the game?,Action Reasoning,clip,False
+g8UiXbc19og,What is the medal awarded to the first runner to reach the finish line in the 1500m run in the video?,Object Reasoning,,True
+Xjf5N9S3jAA,"According to what is shown in the video, how many match points and set points does the winner have before the last rally to win this match?",Counting Problem,clip,False
+Xjf5N9S3jAA,What is the main focus of the video?,Information Synopsis,whole_video,False
+Xjf5N9S3jAA,What does the volunteer squatting next to the middle line do after each rally in the video?,Action Recognition,clip,False
+P69idA8JO98,How does Snow White come to meet the seven miners?,Action Reasoning,clip,False
+P69idA8JO98,What is the Queen's fate in the video?,Action Recognition,clip,False
+P69idA8JO98,What inference can be made about the actress on her interactions in the video?,Action Reasoning,clip,False
+FkrIcmXvv18,What is the main plot of the video?,Information Synopsis,whole_video,False
+FkrIcmXvv18,"Based on the actions of the friar in the video, what can be inferred about his beliefs?",Object Reasoning,,True
+FkrIcmXvv18,What does the decision of the two main characters in the video to get married tell us about their characters?,Action Reasoning,clip,False
+RgJVug6iNs8,What is the central theme of the performance?,Information Synopsis,whole_video,False
+RgJVug6iNs8,How does the story of the wolf conclude in the video?,Object Recognition,frame,False
+RgJVug6iNs8,What can be inferred about the storyline of the video?,Object Reasoning,,True
+D0ZMmQjKn2Q,Why does the magician fail in the first episode?,Action Reasoning,clip,False
+D0ZMmQjKn2Q,"In which order do the following events happen in this video?
+(a) Mr. Bean falls in love with the beautiful singer Roxy and has a wish to get an autograph from her. His attempts are mostly foiled by the bodyguard until he manages to get a kiss mark from Roxy using her handkerchief and Bean is happy.
+(b) Whilst digging for treasure, Mr. Bean builds his own metal detector and goes to hunt for treasure but fails. When he manages to get the treasure and bring it to his flat.
+(c) Mr. Bean and Irma are off for a day at the seaside, where his trunk gets accidentally swapped with that of a stage magician.
+(d) Bean attends a hypnotism show. He unwittingly volunteers to be hypnotised; when the hypnotist makes him think he's a dog, he runs away and then back at home chases Scrapper around the garden and the house.",Temporal Reasoning,clip,False
+D0ZMmQjKn2Q,How does Mr. Bean get off the plane when he finds the island is right down?,Action Recognition,clip,False
+Cb91B0wZYLE,"What is the sequence in which the following magic tricks are performed in this video?
+(a) Joker inside the black Jacks sandwich is mysteriously replaced with the randomly chosen card.
+(b) The positions of Aces and random cards are swapped.
+(c) After a full circle of mixing up, the piles go back to where they started.
+(d) The order of cards is recovered from chaos.",Temporal Reasoning,clip,False
+Cb91B0wZYLE,What is the main focus of this video?,Information Synopsis,whole_video,False
+Cb91B0wZYLE,"According to the video, which magic trick has a tutorial?",Attribute Perception,frame,False
+vDzNVHXc66U,Which is the characteristic of the first wool craft with spoons?,Object Reasoning,,True
+vDzNVHXc66U,Which ingredient is not used in the video?,Object Recognition,frame,False
+vDzNVHXc66U,What is the main topic of this video?,Information Synopsis,whole_video,False
+y9Fne3oUwX4,Which food did the team that chose bananas also select from the following options?,Object Recognition,frame,False
+y9Fne3oUwX4,What letter of the alphabet does the two teams choose to eat differently when it comes to food?,Object Recognition,frame,False
+y9Fne3oUwX4,"As one team enjoys pizza, how many tasks has the other team completed?",OCR Problems,frame,False
+K7YNoRZMv2k,"In what chronological order did the following events take place?
+(a) The Prada brand was almost ceasing to exist.
+(b) The launch of the label Miu Miu.
+(c) Prada gained connections to royal families.
+(d) The arrival of Miuccia Prada.",Temporal Reasoning,clip,False
+K7YNoRZMv2k,What would happen if the daughter didn't assume control of Prada?,Action Recognition,clip,False
+K7YNoRZMv2k,Which item is not being displayed on the product showcase interface?,Object Recognition,frame,False
+vzfTpidE5wg,What is the process of boiling leaves in a pot that the girl introduces at the beginning of the video?,Action Recognition,clip,False
+vzfTpidE5wg,"After organizing the clutter in the cabinet in the video, what is the main topic that the heroine discusses while sitting in front of the camera?",Information Synopsis,whole_video,False
+vzfTpidE5wg,What is inside the Amazon package received by the female protagonist in the video used for?,Object Reasoning,,True
+5i5Be73ESUc,Which of the following things was not discussed by the heroine while driving to work?,Information Synopsis,whole_video,False
+5i5Be73ESUc,What time does the heroine in the video get home from get off work?,Temporal Reasoning,clip,False
+5i5Be73ESUc,Why did the heroine in the video go shopping at Trader joe's?,Action Reasoning,clip,False
+eZ5lFBPpRkM,What is the relationship of the woman standing next to the main character in the video when he visits Jatilui?,Object Reasoning,,True
+eZ5lFBPpRkM,"When the people in the video saw the turtles for the first time, how many days into their journey was it?",Temporal Reasoning,clip,False
+eZ5lFBPpRkM,What does the protagonist of the video record?,Information Synopsis,whole_video,False

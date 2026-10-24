@@ -5,6 +5,10 @@ from datasets import load_dataset
 from src.config import TASK_TO_CLASS, AMBIGUOUS, DATA_DIR
 
 def main():
+    if (os.path.exists(DATA_DIR + "/videomme_mapped.csv")
+            and os.path.exists(DATA_DIR + "/videomme_all.csv")):
+        print("VideoMME CSVs already present, skipping download.")
+        return
     os.makedirs(DATA_DIR, exist_ok=True)
     df = load_dataset("aintropy-ai/video-mme-sample10")["test"].to_pandas()
     df = df[["video_id", "question", "task_type"]].copy()

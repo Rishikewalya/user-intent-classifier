@@ -1,0 +1,13 @@
+setup_commands:
+  - "pip install -r requirements.txt"
+
+run_commands:
+  - "python src/main.py data"
+  - "python src/main.py train"
+  - "python src/main.py evaluate"
+  - "python src/main.py demo"
+
+test_commands:
+  - "python -m pytest -q"
+
+notes: "Run from the repo root. Needs internet on the first run (the MiniLM encoder, about 90 MB, downloads during train). If the encoder can't be downloaded, train and evaluate skip minilm_lr and use the TF-IDF models only. CPU only, takes a few minutes. Developed on Python 3.9 with numpy 1.26.4. The VideoMME sample is already committed as CSVs under data/, so the data step does not need to download it. Starter training and held-out queries in data/ were drafted with an LLM, then reviewed and extended by the author. API (not part of run_commands because it never exits): uvicorn src.serve:app --port 8000. Tests need models/ and data/ to exist, which run_commands creates."

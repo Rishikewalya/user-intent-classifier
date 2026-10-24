@@ -61,7 +61,13 @@ def main():
     rows = []
     for name in MODELS:
         path = "%s/%s.joblib" % (MODEL_DIR, name)
+        if not os.path.exists(path) or name not in thresholds:
+            print("SKIPPING %s (not trained)" % name)
+            continue
         model = joblib.load(path)
+
+        proba = align(model.predict_proba(X), model.classes_)
+        pred = predict_labels(proba)
 
         proba = align(model.predict_proba(X), model.classes_)
         pred = predict_labels(proba)
